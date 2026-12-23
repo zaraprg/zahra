@@ -1,0 +1,116 @@
+
+=== SCENARIO COMPLET (Partie 6) ===
+Ajoute : DELL-2024-001
+Ajoute : HP-2025-014
+Ajoute : HPE-SRV-104
+Ajoute : DELL-SRV-207
+Ajoute : CSCO-SW-09
+Ajoute : UBNT-AP-33
+
+=== AJOUT D'UN DOUBLON ===
+Refuse (doublon) : DELL-2024-001
+
+=== AFFECTATION D'UN UTILISATEUR ===
+[ID #1] Poste de travail | SN: DELL-2024-001 | Dell Latitude 5540 (2024)
+  Etat: En service | Prix achat: 14000.00 DH | Maintenance/an: 725.00 DH
+  Details: OS=Ubuntu 24.04 LTS | RAM=64 Go | Utilisateur=M. Ben Abdellah
+
+=== CHANGEMENTS D'ETAT ===
+Maintenance du switch reforme : 0.00 DH
+Refus attendu : Equipement reforme : changement d'etat refuse
+
+=== INVENTAIRE COMPLET DU PARC INFORMATIQUE ===
+[ID #1] Poste de travail | SN: DELL-2024-001 | Dell Latitude 5540 (2024)
+  Etat: En service | Prix achat: 14000.00 DH | Maintenance/an: 725.00 DH
+  Details: OS=Ubuntu 24.04 LTS | RAM=64 Go | Utilisateur=M. Ben Abdellah
+--------------------------------------------------------------------------------
+[ID #2] Poste de travail | SN: HP-2025-014 | HP EliteDesk 800 (2025)
+  Etat: En service | Prix achat: 9500.00 DH | Maintenance/an: 475.00 DH
+  Details: OS=Windows 11 | RAM=16 Go | Utilisateur=Non affecte
+--------------------------------------------------------------------------------
+[ID #3] Serveur | SN: HPE-SRV-104 | HPE ProLiant DL380 (2023)
+  Etat: En maintenance | Prix achat: 65000.00 DH | Maintenance/an: 6740.00 DH
+  Details: CPU=32 coeurs | Stockage=8.0 To | Virtualise=Oui
+--------------------------------------------------------------------------------
+[ID #4] Serveur | SN: DELL-SRV-207 | Dell PowerEdge R450 (2022)
+  Etat: En service | Prix achat: 48000.00 DH | Maintenance/an: 4800.00 DH
+  Details: CPU=16 coeurs | Stockage=4.0 To | Virtualise=Non
+--------------------------------------------------------------------------------
+[ID #5] Equipement reseau | SN: CSCO-SW-09 | Cisco Catalyst 9200 (2022)
+  Etat: Hors service | Prix achat: 22000.00 DH | Maintenance/an: 0.00 DH
+  Details: Ports=48 | Debit=10.0 Gbps | IP Admin=192.168.10.1
+--------------------------------------------------------------------------------
+[ID #6] Equipement reseau | SN: UBNT-AP-33 | Ubiquiti U6 Pro (2024)
+  Etat: En service | Prix achat: 2000.00 DH | Maintenance/an: 140.00 DH
+  Details: Ports=1 | Debit=2.5 Gbps | IP Admin=192.168.10.20
+--------------------------------------------------------------------------------
+
+=== EQUIPEMENTS EN SERVICE ===
+[ID #1] Poste de travail | SN: DELL-2024-001 | Dell Latitude 5540 (2024)
+  Etat: En service | Prix achat: 14000.00 DH | Maintenance/an: 725.00 DH
+  Details: OS=Ubuntu 24.04 LTS | RAM=64 Go | Utilisateur=M. Ben Abdellah
+--------------------------------------------------------------------------------
+[ID #2] Poste de travail | SN: HP-2025-014 | HP EliteDesk 800 (2025)
+  Etat: En service | Prix achat: 9500.00 DH | Maintenance/an: 475.00 DH
+  Details: OS=Windows 11 | RAM=16 Go | Utilisateur=Non affecte
+--------------------------------------------------------------------------------
+[ID #4] Serveur | SN: DELL-SRV-207 | Dell PowerEdge R450 (2022)
+  Etat: En service | Prix achat: 48000.00 DH | Maintenance/an: 4800.00 DH
+  Details: CPU=16 coeurs | Stockage=4.0 To | Virtualise=Non
+--------------------------------------------------------------------------------
+[ID #6] Equipement reseau | SN: UBNT-AP-33 | Ubiquiti U6 Pro (2024)
+  Etat: En service | Prix achat: 2000.00 DH | Maintenance/an: 140.00 DH
+  Details: Ports=1 | Debit=2.5 Gbps | IP Admin=192.168.10.20
+--------------------------------------------------------------------------------
+
+=== RECAPITULATIF FINANCIER ===
+Nombre total d'equipements actifs en memoire : 6
+Cout total d'acquisition du parc : 160500.00 DH
+Cout annuel global de maintenance : 12880.00 DH
+
+=== SUPPRESSION ===
+Suppression #3 : reussie
+Seconde suppression : introuvable
+Nombre total d'equipements actifs en memoire : 5
+Cout total d'acquisition du parc : 95500.00 DH
+Cout annuel global de maintenance : 6140.00 DH
+
+=== TEST ETATS (Partie 2) ===
+[ID #8] Poste de travail | SN: T-001 | Lenovo ThinkPad T14 (2024)
+  Etat: En service | Prix achat: 12000.00 DH | Maintenance/an: 600.00 DH
+  Details: OS=Windows 11 | RAM=16 Go | Utilisateur=Non affecte
+[ID #9] Serveur | SN: T-002 | Dell R650 (2023)
+  Etat: En service | Prix achat: 60000.00 DH | Maintenance/an: 6000.00 DH
+  Details: CPU=8 coeurs | Stockage=4.0 To | Virtualise=Non
+Etat : En maintenance
+Etat : Hors service
+Refus attendu : Equipement reforme : changement d'etat refuse
+
+=== TEST CYCLE DE VIE (Partie 3) ===
+Avant le bloc : 0
+Original #11, copie #12
+Dans le bloc : 3
+  [trace] destruction de l'equipement #12
+  [trace] destruction de l'equipement #11
+  [trace] destruction de l'equipement #10
+Apres le bloc : 0
+
+=== TEST MAINTENANCE (Partie 4) ===
+[OK]    Poste 32 Go : 500.00 DH (attendu 500.00)
+[OK]    Poste 64 Go : 525.00 DH (attendu 525.00)
+[OK]    Serveur 8 coeurs : 5000.00 DH (attendu 5000.00)
+[OK]    Serveur 16 coeurs : 5000.00 DH (attendu 5000.00)
+[OK]    Serveur 32 coeurs : 5240.00 DH (attendu 5240.00)
+[OK]    Reseau 1 Gbps : 700.00 DH (attendu 700.00)
+[OK]    Reseau 10 Gbps : 820.00 DH (attendu 820.00)
+[OK]    Serveur hors service : 0.00 DH (attendu 0.00)
+
+=== TEST VALEURS INVALIDES ===
+[OK]    Serie vide : Le numero de serie ne doit pas etre vide
+[OK]    Prix nul : Le prix d'achat doit etre strictement positif
+[OK]    Annee 1980 : L'annee d'acquisition doit etre >= 1990
+[OK]    RAM nulle : La RAM doit etre strictement positive
+Compteur inchange : oui
+
+=== FIN ===
+Equipements actifs apres destruction du parc : 0

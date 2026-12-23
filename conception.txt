@@ -1,0 +1,38 @@
+                 +----------------------+
+                 |   ParcInformatique   |
+                 +----------------------+
+                 | - equipements        |
+                 +----------------------+
+                 | + ajouter / supprimer|
+                 | + rechercher...      |
+                 | + modifierEtat       |
+                 | + afficher...        |
+                 | + calculerCout...    |
+                 +----------+-----------+
+                            | composition  1 <>---- 0..*
+                            v
+        +--------------------------------------+
+        |       Equipement  {abstraite}        |
+        +--------------------------------------+
+        | - id, numeroSerie, marque, modele    |
+        | - anneeAcquisition, prixAchat, etat  |
+        | - prochainId, nbEquipementsActifs    |  (statiques)
+        +--------------------------------------+
+        | + changerEtat(e)                     |
+        | + calculerCoutMaintenance() = 0      |
+        | + getCategorie() = 0                 |
+        | + afficherInfos()  virtual           |
+        | + ~Equipement()    virtual           |
+        +------------------^-------------------+
+                           |  heritage public
+        +------------------+-------------------+
+        |                  |                   |
++---------------+  +---------------+  +-------------------+
+| PosteTravail  |  |    Serveur    |  | EquipementReseau  |
++---------------+  +---------------+  +-------------------+
+| - os          |  | - nbCoeurs    |  | - nbPorts         |
+| - ramGo       |  | - stockageTo  |  | - debitGbps       |
+| - utilisateur |  | - estVirtualise| | - adresseIP       |
++---------------+  +---------------+  +-------------------+
+
+<<enumeration>> EtatEquipement : EN_SERVICE, EN_MAINTENANCE, HORS_SERVICE
